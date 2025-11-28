@@ -1,0 +1,246 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap");
+
+:root {
+  --navy: #0d4a8c;
+  --orange: #f15a29;
+  --text: #1c1f26;
+  --muted: #5c636f;
+  --border: #e5e7ec;
+}
+
+.page {
+  min-height: 100vh;
+  background: #fafafa;
+  color: var(--text);
+  font-family: "Poppins", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont,
+    sans-serif;
+}
+
+.header {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 6px 18px rgba(15, 32, 58, 0.08);
+  display: flex;
+  justify-content: center;
+}
+
+.headerInner {
+  width: 1440px;
+  max-width: 100%;
+  height: 70px;
+  margin: 0 auto;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+}
+
+.headerBar {
+  width: 1140px;
+  max-width: 100%;
+  height: 60px;
+  margin-left: 150px;
+  margin-top: 5px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 0 32px;
+  box-sizing: border-box;
+  justify-content: space-between;
+}
+
+.brandBlock {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 240px;
+}
+
+.brandMark {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brandName {
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.brandAccent {
+  color: var(--orange);
+  margin-right: 4px;
+}
+
+.brandTagline {
+  font-size: 13px;
+  color: var(--navy);
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 15px;
+  margin-left: auto;
+  justify-content: center;
+  flex: 1;
+}
+
+.navLink {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.navLink:hover {
+  color: var(--navy);
+}
+
+.signupButton {
+  background: #072b59;
+  color: #fff;
+  border: none;
+  width: 120px;
+  height: 40px;
+  margin-top: 10px;
+  margin-left: auto;
+  top: 10px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.12);
+  cursor: pointer;
+}
+
+.heroSection {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+.heroInner {
+  width: min(1100px, calc(100% - 120px));
+  margin: 0 auto;
+  padding: 48px 0 56px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 28px;
+}
+
+.breadcrumbItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.breadcrumbLink {
+  color: #1a4b8f;
+}
+
+.breadcrumbDivider {
+  color: var(--border);
+}
+
+.breadcrumbCurrent {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.heroCopy {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.heroTitle {
+  font-size: clamp(42px, 5vw, 58px);
+  font-weight: 500;
+  letter-spacing: -0.5px;
+}
+
+.heroTitle span {
+  color: var(--orange);
+  font-weight: 600;
+}
+
+.heroSubtitle {
+  font-size: 18px;
+  color: var(--muted);
+  line-height: 1.5;
+  max-width: 720px;
+}
+
+@media (max-width: 900px) {
+  .headerInner {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .headerBar {
+    width: 100%;
+    margin-left: 0;
+    padding: 0 24px;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    height: auto;
+    position: relative;
+  }
+
+  .brandBlock,
+  .signupButton {
+    position: static;
+    margin: 0;
+  }
+
+  .nav {
+    position: static;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    height: auto;
+  }
+
+  .navLink {
+    position: static;
+    width: auto !important;
+    left: 0 !important;
+    top: 0;
+    height: auto;
+  }
+
+  .heroInner {
+    width: min(100%, calc(100% - 48px));
+  }
+}
+
+@media (max-width: 560px) {
+  .brandBlock {
+    flex-direction: column;
+  }
+
+  .headerBar {
+    padding: 0 16px;
+  }
+
+  .heroInner {
+    padding: 36px 0 44px;
+  }
+
+  .heroSubtitle {
+    font-size: 16px;
+  }
+}
